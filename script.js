@@ -375,18 +375,18 @@ const defaultProducts = [
   {
     id: 6,
     isHit: true,
-    name: "Pixi Rose Tonic Nourishing & pH Balancing Facial Toner",
+    name: "Pixi – Rose Tonic",
     category: "toner",
     categoryLabel: "Toner & Essence",
     concern: "brightening",
-    volume: "150ml",
+    volume: "100ml",
     skinType: "All Skin Types",
-    regularPrice: 1450,
-    salePrice: 1190,
+    regularPrice: 1990,
+    salePrice: 1899,
     inStock: true,
     image: "product-6.jpg",
     gallery: ["product-6.jpg", "product-6-2.jpg"],
-    description: "Alcohol-free Damascus rosewater and Niacinamide toner that calms redness, balances pH, and preps skin for serums.",
+    description: "Pixi Rose Tonic is a gentle, alcohol-free hydrating toner infused with pure Rose Flower Water and botanical extracts. It instantly calms redness, balances skin pH, and deeply refreshes dry or sensitive skin for a soft, healthy glow.",
     fullDetails: `
       <p>Refresh, soothe, and rebalance your complexion after cleansing with <strong>Pixi Rose Tonic Nourishing &amp; pH Balancing Facial Toner</strong>. Infused with pure Damascus Rosewater, Elderflower, and Niacinamide, this alcohol-free botanical toner replenishes lost hydration and minimizes the look of redness.</p>
       <p>It restores your skin's optimal pH level right after washing so your serums and moisturizers absorb faster and work more effectively.</p>
